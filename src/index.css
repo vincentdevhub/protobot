@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Syne:wght@600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap');
+
+:root {
+  --font-display: 'Syne', 'Noto Sans TC', sans-serif;
+  --font-body: 'Noto Sans TC', 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --ink: #102a1f;
+  --ink-soft: #243f33;
+  --muted: #5a7266;
+  --accent: #0d9488;
+  --accent-deep: #0f766e;
+  --danger: #b91c1c;
+  --line: rgba(16, 42, 31, 0.14);
+  --line-strong: rgba(16, 42, 31, 0.22);
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--ink);
+  background-color: #eef6f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+textarea {
+  font: inherit;
+}
